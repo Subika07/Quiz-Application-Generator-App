@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<AnchorPane xmlns:fx="http://javafx.com/fxml" fx:controller="com.quizapp.controller.LoginController">
+  <children>
+    <VBox alignment="CENTER" spacing="12" layoutX="200" layoutY="120" prefWidth="500" prefHeight="350">
+      <Label text="Quiz App - Login" style="-fx-font-size: 26px; -fx-font-weight: bold;"/>
+      <TextField fx:id="usernameField" promptText="Username" prefWidth="320"/>
+      <PasswordField fx:id="passwordField" promptText="Password" prefWidth="320"/>
+      <HBox spacing="10">
+        <Button text="Login" onAction="#onLogin" prefWidth="140"/>
+        <Button text="Register" onAction="#goToRegister" prefWidth="140"/>
+      </HBox>
+      <Label fx:id="messageLabel" textFill="red"/>
+    </VBox>
+  </children>
+</AnchorPane>

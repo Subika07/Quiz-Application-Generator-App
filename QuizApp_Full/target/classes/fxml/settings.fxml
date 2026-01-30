@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<AnchorPane xmlns:fx="http://javafx.com/fxml" fx:controller="com.quizapp.controller.SettingsController" style="-fx-padding:20;">
+  <children>
+    <VBox spacing="12" layoutX="10" layoutY="10">
+      <Label text="Settings" style="-fx-font-size:22px; -fx-font-weight:bold;"/>
+      <Label text="Difficulty:"/>
+      <ChoiceBox fx:id="difficultyChoice" prefWidth="200"/>
+      <Label text="Questions per Quiz:"/>
+      <ChoiceBox fx:id="countChoice" prefWidth="200"/>
+      <Label text="Timer per question (seconds):"/>
+      <HBox spacing="8">
+        <ChoiceBox fx:id="timerChoice" prefWidth="120"/>
+        <CheckBox fx:id="timerToggle" text="Enable Timer"/>
+      </HBox>
+      <Separator/>
+      <Button text="Save Settings" onAction="#saveSettings" prefWidth="160"/>
+      <Button text="Reset Quiz History" onAction="#resetHistory" prefWidth="160"/>
+      <Label fx:id="messageLabel" textFill="green"/>
+    </VBox>
+  </children>
+</AnchorPane>

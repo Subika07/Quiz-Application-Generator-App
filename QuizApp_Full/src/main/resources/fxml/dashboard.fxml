@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<BorderPane xmlns:fx="http://javafx.com/fxml" fx:controller="com.quizapp.controller.DashboardController">
+  <left>
+    <VBox spacing="12" prefWidth="200" style="-fx-background-color: #263238; -fx-padding: 16;">
+      <Label text="Menu" style="-fx-text-fill: white; -fx-font-size: 18px; -fx-font-weight: bold;"/>
+      <Button text="Start Quiz" onAction="#startQuiz" style="-fx-background-color: transparent; -fx-text-fill: white;"/>
+      <Button text="Results" onAction="#loadResults" style="-fx-background-color: transparent; -fx-text-fill: white;"/>
+      <Button text="Settings" onAction="#loadSettings" style="-fx-background-color: transparent; -fx-text-fill: white;"/>
+      <Button text="Logout" onAction="#logout" style="-fx-background-color: #e53935; -fx-text-fill: white;"/>
+    </VBox>
+  </left>
+  <center>
+    <StackPane fx:id="contentArea" style="-fx-padding: 20;">
+      <Label text="Welcome to Quiz App" style="-fx-font-size: 24px; -fx-font-weight: bold;"/>
+    </StackPane>
+  </center>
+</BorderPane>

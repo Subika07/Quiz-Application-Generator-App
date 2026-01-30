@@ -1,0 +1,13 @@
+com\quizapp\model\AppSettings.class
+com\quizapp\controller\SettingsController.class
+com\quizapp\model\QuizData$Difficulty.class
+com\quizapp\model\Question.class
+com\quizapp\controller\ResultsController.class
+com\quizapp\controller\QuizResultHolder.class
+com\quizapp\controller\DashboardController.class
+com\quizapp\controller\LoginController.class
+com\quizapp\controller\QuizController.class
+com\quizapp\model\QuizData.class
+com\quizapp\Main.class
+com\quizapp\controller\RegisterController.class
+com\quizapp\model\User.class

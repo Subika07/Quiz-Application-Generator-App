@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<StackPane xmlns:fx="http://javafx.com/fxml" fx:controller="com.quizapp.controller.ResultsController">
+  <VBox alignment="CENTER" spacing="12">
+    <Label text="Quiz Results" style="-fx-font-size:24px; -fx-font-weight:bold;"/>
+    <Label fx:id="scoreLabel" style="-fx-font-size:18px;"/>
+    <Label fx:id="percentLabel" style="-fx-font-size:16px;"/>
+    <Label fx:id="timeLabel" style="-fx-font-size:14px;"/>
+    <Label fx:id="statMessage" style="-fx-font-size:14px; -fx-text-fill:#6A1B9A;"/>
+    <HBox spacing="10">
+      <Button text="Back to Dashboard" onAction="#backToDashboard" prefWidth="160"/>
+      <Button text="Next Quiz Set" onAction="#nextQuizSet" prefWidth="160"/>
+    </HBox>
+  </VBox>
+</StackPane>
